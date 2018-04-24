@@ -5,6 +5,11 @@
 - React i Bootstrap 4 => https://reactstrap.github.io/
 
 
+## Wrzucenie strony na gh-pages można wykonać komendą (w systemie wymagany jest zainstalowany yarn):
+```
+yarn deploy
+```
+
 
 ## Przydatne snippety
 - Aby wywołać w konsoli przeglądarki daną akcję (dispatch an action) trzeba przejść na zakładkę "react" i wybrać komponent `Connect(Home)`. Następnie w konsoli wystarczy wywołać akcję w taki sposób:
